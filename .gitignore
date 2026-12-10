@@ -1,6 +1,0 @@
-FileSharePro/uploads/*
-!FileSharePro/uploads/.gitkeep
-FileSharePro/database.db
-*.db
-*.zip
-.env
